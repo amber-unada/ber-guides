@@ -125,9 +125,10 @@ footer {
     margin-bottom: 1.5rem;
     display: flex;
     flex-direction: column;
-    max-width: 350px;
+    max-width: 260px;
     box-sizing: border-box;
     width: 100%;
+    justify-content: center;
 }
 
 .place-card img {
@@ -159,6 +160,18 @@ footer {
 .place-list {
     display: flex;
     gap: 24px;
+    flex-wrap: wrap;
+}
+
+.place-card h2,
+.place-card h3,
+.card h2,
+.card h3 {
+    min-height: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 0 1rem 0;
 }
 
 /* FORMS */

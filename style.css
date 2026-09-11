@@ -29,6 +29,11 @@ h1, h3, h4, h5, h6 {
     margin-top: 0;
 }
 
+.site-header h1 {
+    margin: 0;
+    text-align: left;
+}
+
 h2 {
     font-family: 'Oswald', sans-serif;
     text-align: center;
@@ -54,6 +59,17 @@ header {
     box-shadow: 0 0 15px var(--border-glow);
     padding: 1.5rem 1rem;
     text-align: center;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-header nav ul {
+  display: flex;
+  gap: 10px;
 }
 
 nav ul {
@@ -138,6 +154,11 @@ footer {
 .card:hover, .place-card:hover {
     box-shadow: 0 0 20px var(--neon-red);
     transition: all 0.3s ease-in-out;
+}
+
+.place-list {
+    display: flex;
+    gap: 24px;
 }
 
 /* FORMS */

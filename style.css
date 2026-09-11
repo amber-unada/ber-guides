@@ -351,3 +351,16 @@ button:focus {
   outline: 3px solid var(--muted-grey);
   outline-offset: 2px;
 }
+
+.form-divider {
+    width: 100%;
+    border: none;
+    height: 1px;
+    background-color: #ff003c;
+    box-shadow: 0 0 8px #ff003c;
+    margin: 1.5rem auto;
+}
+
+.form-group {
+    flex-direction: row;
+}

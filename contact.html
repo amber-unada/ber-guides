@@ -29,38 +29,40 @@
         </h2>
     </article>
 
-        <form id="demo">
-  <fieldset>
-    <legend>Feel free to drop feedback!</legend>
-    <p>
-      <label for="nm">Name</label><br>
-      <input type="text" id="nm" name="nm" required>
-    </p>
-    <p>
-      <label for="em">Email</label><br>
-      <input type="email" id="em" name="em" required>
-    </p>
-  </fieldset>
-
-    <div class="form-group">
-        <label for="subject">Subject</label>
-        <select id="subject" name="subject" required>
-            <option value="" disabled selected>-- Choose Subject --</option>
-            <option value="suggestion">Suggest More Places</option>
-            <option value="recommendation">Correct Some Information</option>
-            <option value="question">Ask Questions</option>
-            <option value="feedback">General Inquiries</option>
-        </select>
-    </div>
+    <form id="demo">
+    <fieldset>
+        <legend>Feel free to drop feedback!</legend>
+        <p>
+        <label for="nm">Name</label><br>
+        <input type="text" id="nm" name="nm" required>
+        </p>
+        <p>
+        <label for="em">Email</label><br>
+        <input type="email" id="em" name="em" required>
+        </p>
     
-  <p>
-    <label for="msg">Feedback/Message</label><br>
-    <textarea id="msg" name="msg" rows="3" required></textarea>
-  </p>
+        <hr class="form-divider">
 
-    <div class="button-container">
-        <button type="submit">Send message</button>
-    </div>
+        <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+                <option value="" disabled selected>-- Choose Subject --</option>
+                <option value="suggestion">Suggest More Places</option>
+                <option value="recommendation">Correct Some Information</option>
+                <option value="question">Ask Questions</option>
+                <option value="feedback">General Inquiries</option>
+            </select>
+        </div>
+
+        <p>
+            <label for="msg">Feedback/Message</label><br>
+            <textarea id="msg" name="msg" rows="3" required></textarea>
+        </p>
+
+        <div class="button-container">
+            <button type="submit">Send message</button>
+        </div>
+    </fieldset>
 </form>
 <p id="log"></p>
 </html>

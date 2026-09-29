@@ -367,28 +367,16 @@ button:focus {
 
 .page {
   display: grid;
-  grid-template-columns: 180px 1fr;
+  grid-template-columns: 1fr;
   grid-template-areas:
-    "masthead masthead"
-    "side     main"
-    "foot     foot";
-  gap: 16px;
+    "masthead"
+    "main"
+    "side"
+    "foot";
 }
 
 header { 
     grid-area: masthead; 
-}
-
-aside  { 
-    grid-area: side; 
-}
-
-main   { 
-    grid-area: main; 
-}
-
-footer { 
-    grid-area: foot; 
 }
 
 aside {
@@ -399,6 +387,14 @@ aside {
   padding: 20px;
   border-radius: 4px;
   color: #ffffff;
+}
+
+main   { 
+    grid-area: main; 
+}
+
+footer { 
+    grid-area: foot; 
 }
 
 aside h3 {
@@ -418,4 +414,14 @@ aside ul {
 aside ul li:hover {
   color: #710C24;
   cursor: pointer;
+}
+
+@media (min-width: 700px) {
+  .page {
+    grid-template-columns: 220px 1fr;
+    grid-template-areas:
+      "masthead masthead"
+      "side     main"
+      "foot     foot";
+  }
 }

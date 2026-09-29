@@ -364,3 +364,58 @@ button:focus {
 .form-group {
     flex-direction: row;
 }
+
+.page {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  grid-template-areas:
+    "masthead masthead"
+    "side     main"
+    "foot     foot";
+  gap: 16px;
+}
+
+header { 
+    grid-area: masthead; 
+}
+
+aside  { 
+    grid-area: side; 
+}
+
+main   { 
+    grid-area: main; 
+}
+
+footer { 
+    grid-area: foot; 
+}
+
+aside {
+  grid-area: side;
+  background-color: #ff1818;
+  border: 1px solid #b85f5f;
+  box-shadow: 0 0 10px rgba(#ff4b4b);
+  padding: 20px;
+  border-radius: 4px;
+  color: #ffffff;
+}
+
+aside h3 {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #121420;
+  padding-bottom: 5px;
+}
+
+aside ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+aside ul li:hover {
+  color: #710C24;
+  cursor: pointer;
+}

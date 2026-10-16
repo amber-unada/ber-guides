@@ -5,12 +5,12 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Amber's Bizarre Adventures</title>
         
-      <link rel="stylesheet" href="../style.css">
+      <link rel="stylesheet" href="style.css">
     
    </head>
    <main>
       <header class="site-header">
-         <h1 style="color: white; font-family: 'Oswald', sans-serif; text-align: center;">Amber's Bizarre Adventures</h1>
+         <h1 id="guideName" style="color: white; font-family: 'Oswald', sans-serif; text-align: center;">Amber's Bizarre Adventures</h1>
          <nav>
             <ul>
                <li><a href="index.html" style="font-family: Bebas Neue, sans-serif; text-align: center;">Home</a></li>
@@ -63,7 +63,10 @@
 
    <h2 style="color:white; font-family: 'Oswald', sans-serif; text-align: center; ">My Most Favorites</h2>
 
-   <body style ="background-color:black"></body>
+   <body style ="background-color:black">
+
+      <script src="script.js" defer></script>
+   </body>
 
 
    <div class="page">
@@ -122,5 +125,6 @@
    </div>
 </html>
 <footer>
-   <p style="color: white;">&copy; 2026 ABA. All rights reserved.</p>
+   <p id="copyRight"></p>
+   <p>Total Spots: <span id="total-spots">0</span> | Rating: <span id="avg-rating">0</span>/5</p>
 </footer>

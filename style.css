@@ -425,3 +425,13 @@ aside ul li:hover {
       "foot     foot";
   }
 }
+
+.place-status {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+
+

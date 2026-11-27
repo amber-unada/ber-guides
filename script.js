@@ -1,4 +1,4 @@
-const guideName = "Warehouse Coffee";
+const guideName = "Amber's Bizarre Adventures";
 const currentYear = 2026;
 const copyRightText = `© ${currentYear} ${guideName}. All rights reserved.`;
 const ratings = [3.5, 4.8, 4.9, 5.0];

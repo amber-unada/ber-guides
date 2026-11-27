@@ -429,8 +429,6 @@ aside ul li:hover {
     gap: 8px;
 }
 
-
-/* CENTER THE CARDS ON THE WHOLE PAGE */
 @media (min-width: 700px) {
   .page {
     grid-template-columns: 220px 1fr 220px;
@@ -441,8 +439,8 @@ aside ul li:hover {
   }
 }
 
-
 /* Inside the Warehouse HTML  */
+
 main > h1 {
   font-size: clamp(1.5rem, 4vw, 2rem);
   letter-spacing: 0.08em;
@@ -746,6 +744,7 @@ form.suggest-form button[type="submit"]:hover {
     transition: none;
   }
 }
+
 /* CONTACT PAGE */
 
 article:has(> h2 > p) {
